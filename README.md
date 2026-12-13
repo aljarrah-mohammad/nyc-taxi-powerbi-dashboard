@@ -79,5 +79,5 @@ NYC Taxi and Limousine Commission (TLC), *Trip Record Data* (yellow taxi, 2019鈥
 **Mohammad Radwan Aljarrah**: Data Analytics trainee 路 [LinkedIn](https://www.linkedin.com/in/mohammed-aljarrah-27a622243) 路 aljarrahmohamad7@gmail.com
 
 
-**Omar Ahmad Alshorman**: Data Analytics trainee 路 [LinkedIn]([https://www.linkedin.com/in/omar-alshorman-388936221/) 路 
+**Omar Ahmad Alshorman**: Data Analytics trainee 路 [LinkedIn](https://www.linkedin.com/in/omar-alshorman-388936221/) 路 
 alshormanomar7@gmail.com
