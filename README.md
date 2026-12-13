@@ -74,6 +74,10 @@ Card Tip % only uses card payments, because the TLC records tips only for card p
 
 NYC Taxi and Limousine Commission (TLC), *Trip Record Data* (yellow taxi, 2019–2020) and *Taxi Zone Lookup Table*, via NYC Open Data. The sample was prepared for a data analytics training program.
 
-## Author
+## Authors
 
 **Mohammad Radwan Aljarrah**: Data Analytics trainee · [LinkedIn](https://www.linkedin.com/in/mohammed-aljarrah-27a622243) · aljarrahmohamad7@gmail.com
+
+
+**Omar Ahmad Alshorman**: Data Analytics trainee · [LinkedIn]([https://www.linkedin.com/in/omar-alshorman-388936221/) · 
+alshormanomar7@gmail.com
